@@ -1,6 +1,6 @@
 {
   "service": "MuQing 线上服务监控探针",
-  "generated_at": "2026-12-02 09:30:03",
+  "generated_at": "2026-12-02 09:35:03",
   "interval": 300,
   "summary": {
     "total": 11,
@@ -18,9 +18,9 @@
       "remark": "",
       "ok": true,
       "status_code": 200,
-      "latency_ms": 410,
+      "latency_ms": 466,
       "error": null,
-      "checked_at": "2026-12-02 09:25:57",
+      "checked_at": "2026-12-02 09:30:59",
       "history": [
         {
           "t": "2026-12-02 07:35:05",
@@ -159,6 +159,12 @@
           "ok": true,
           "code": 200,
           "ms": 410
+        },
+        {
+          "t": "2026-12-02 09:30:59",
+          "ok": true,
+          "code": 200,
+          "ms": 466
         }
       ]
     },
@@ -171,9 +177,9 @@
       "remark": "",
       "ok": true,
       "status_code": 200,
-      "latency_ms": 445,
+      "latency_ms": 428,
       "error": null,
-      "checked_at": "2026-12-02 09:25:57",
+      "checked_at": "2026-12-02 09:30:59",
       "history": [
         {
           "t": "2026-12-02 07:35:05",
@@ -312,6 +318,12 @@
           "ok": true,
           "code": 200,
           "ms": 445
+        },
+        {
+          "t": "2026-12-02 09:30:59",
+          "ok": true,
+          "code": 200,
+          "ms": 428
         }
       ]
     },
@@ -324,9 +336,9 @@
       "remark": "",
       "ok": true,
       "status_code": 200,
-      "latency_ms": 412,
+      "latency_ms": 499,
       "error": null,
-      "checked_at": "2026-12-02 09:25:57",
+      "checked_at": "2026-12-02 09:30:59",
       "history": [
         {
           "t": "2026-12-02 07:35:05",
@@ -465,6 +477,12 @@
           "ok": true,
           "code": 200,
           "ms": 412
+        },
+        {
+          "t": "2026-12-02 09:30:59",
+          "ok": true,
+          "code": 200,
+          "ms": 499
         }
       ]
     },
@@ -477,9 +495,9 @@
       "remark": "地址来自 model_addr.json 的 url 字段；本机直连 *.trycloudflare.com 会被重置，需走系统代理。",
       "ok": false,
       "status_code": 502,
-      "latency_ms": 1086,
+      "latency_ms": 1119,
       "error": "HTTP 502",
-      "checked_at": "2026-12-02 09:25:59",
+      "checked_at": "2026-12-02 09:31:00",
       "history": [
         {
           "t": "2026-12-02 07:35:06",
@@ -618,6 +636,12 @@
           "ok": false,
           "code": 502,
           "ms": 1086
+        },
+        {
+          "t": "2026-12-02 09:31:00",
+          "ok": false,
+          "code": 502,
+          "ms": 1119
         }
       ]
     },
@@ -632,7 +656,7 @@
       "status_code": null,
       "latency_ms": null,
       "error": "连接失败：[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)",
-      "checked_at": "2026-12-02 09:25:59",
+      "checked_at": "2026-12-02 09:31:00",
       "history": [
         {
           "t": "2026-12-02 07:35:06",
@@ -771,6 +795,12 @@
           "ok": false,
           "code": null,
           "ms": null
+        },
+        {
+          "t": "2026-12-02 09:31:00",
+          "ok": false,
+          "code": null,
+          "ms": null
         }
       ]
     },
@@ -783,9 +813,9 @@
       "remark": "",
       "ok": true,
       "status_code": 200,
-      "latency_ms": 3,
+      "latency_ms": 4,
       "error": null,
-      "checked_at": "2026-12-02 09:25:59",
+      "checked_at": "2026-12-02 09:31:00",
       "history": [
         {
           "t": "2026-12-02 07:35:06",
@@ -924,6 +954,12 @@
           "ok": true,
           "code": 200,
           "ms": 3
+        },
+        {
+          "t": "2026-12-02 09:31:00",
+          "ok": true,
+          "code": 200,
+          "ms": 4
         }
       ]
     },
@@ -938,7 +974,7 @@
       "status_code": 200,
       "latency_ms": 3,
       "error": null,
-      "checked_at": "2026-12-02 09:25:59",
+      "checked_at": "2026-12-02 09:31:00",
       "history": [
         {
           "t": "2026-12-02 07:35:06",
@@ -1077,6 +1113,12 @@
           "ok": true,
           "code": 200,
           "ms": 3
+        },
+        {
+          "t": "2026-12-02 09:31:00",
+          "ok": true,
+          "code": 200,
+          "ms": 3
         }
       ]
     },
@@ -1091,7 +1133,7 @@
       "status_code": null,
       "latency_ms": null,
       "error": "连接失败：[WinError 10061] 由于目标计算机积极拒绝，无法连接。",
-      "checked_at": "2026-12-02 09:25:59",
+      "checked_at": "2026-12-02 09:31:00",
       "history": [
         {
           "t": "2026-12-02 07:35:06",
@@ -1230,6 +1272,12 @@
           "ok": false,
           "code": null,
           "ms": null
+        },
+        {
+          "t": "2026-12-02 09:31:00",
+          "ok": false,
+          "code": null,
+          "ms": null
         }
       ]
     },
@@ -1244,7 +1292,7 @@
       "status_code": 404,
       "latency_ms": 3,
       "error": null,
-      "checked_at": "2026-12-02 09:25:59",
+      "checked_at": "2026-12-02 09:31:00",
       "history": [
         {
           "t": "2026-12-02 07:35:06",
@@ -1383,6 +1431,12 @@
           "ok": true,
           "code": 404,
           "ms": 3
+        },
+        {
+          "t": "2026-12-02 09:31:00",
+          "ok": true,
+          "code": 404,
+          "ms": 3
         }
       ]
     },
@@ -1395,9 +1449,9 @@
       "remark": "MuQingConverterCore（uvicorn）。2026-10-16 起改探本机 /health：原 ngrok 公网目标承担的「转换器存活」职责由这里以**本地**（不计额度）方式承担，且 /health 200 是真实健康信号，比原来「根路径 404 = 端口有进程」更强。accept_4xx 保留兜底。",
       "ok": true,
       "status_code": 200,
-      "latency_ms": 1540,
+      "latency_ms": 1542,
       "error": null,
-      "checked_at": "2026-12-02 09:25:59",
+      "checked_at": "2026-12-02 09:31:00",
       "history": [
         {
           "t": "2026-12-02 07:35:06",
@@ -1536,6 +1590,12 @@
           "ok": true,
           "code": 200,
           "ms": 1540
+        },
+        {
+          "t": "2026-12-02 09:31:00",
+          "ok": true,
+          "code": 200,
+          "ms": 1542
         }
       ]
     },
@@ -1550,7 +1610,7 @@
       "status_code": null,
       "latency_ms": null,
       "error": "连接失败：[WinError 10061] 由于目标计算机积极拒绝，无法连接。",
-      "checked_at": "2026-12-02 09:25:59",
+      "checked_at": "2026-12-02 09:31:00",
       "history": [
         {
           "t": "2026-12-02 07:35:06",
@@ -1689,9 +1749,15 @@
           "ok": false,
           "code": null,
           "ms": null
+        },
+        {
+          "t": "2026-12-02 09:31:00",
+          "ok": false,
+          "code": null,
+          "ms": null
         }
       ]
     }
   ],
-  "embedded_at": "2026-12-02 09:30:03"
+  "embedded_at": "2026-12-02 09:35:03"
 }
