@@ -1,6 +1,6 @@
 {
   "service": "MuQing 线上服务监控探针",
-  "generated_at": "2026-12-05 21:25:08",
+  "generated_at": "2026-12-05 21:30:03",
   "interval": 300,
   "summary": {
     "total": 11,
@@ -18,16 +18,10 @@
       "remark": "",
       "ok": true,
       "status_code": 200,
-      "latency_ms": 1430,
+      "latency_ms": 520,
       "error": null,
-      "checked_at": "2026-12-05 21:24:55",
+      "checked_at": "2026-12-05 21:30:03",
       "history": [
-        {
-          "t": "2026-12-05 18:57:43",
-          "ok": true,
-          "code": 200,
-          "ms": 494
-        },
         {
           "t": "2026-12-05 19:02:45",
           "ok": true,
@@ -201,6 +195,12 @@
           "ok": true,
           "code": 200,
           "ms": 1430
+        },
+        {
+          "t": "2026-12-05 21:30:03",
+          "ok": true,
+          "code": 200,
+          "ms": 520
         }
       ]
     },
@@ -2155,5 +2155,5 @@
       ]
     }
   ],
-  "embedded_at": "2026-12-05 21:25:08"
+  "embedded_at": "2026-12-05 21:30:03"
 }
