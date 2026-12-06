@@ -1,6 +1,6 @@
 {
   "service": "MuQing 线上服务监控探针",
-  "generated_at": "2026-12-06 12:30:03",
+  "generated_at": "2026-12-06 12:35:05",
   "interval": 300,
   "summary": {
     "total": 11,
@@ -18,16 +18,10 @@
       "remark": "",
       "ok": true,
       "status_code": 200,
-      "latency_ms": 540,
+      "latency_ms": 867,
       "error": null,
-      "checked_at": "2026-12-06 12:25:27",
+      "checked_at": "2026-12-06 12:30:30",
       "history": [
-        {
-          "t": "2026-12-06 09:58:44",
-          "ok": true,
-          "code": 200,
-          "ms": 440
-        },
         {
           "t": "2026-12-06 10:03:45",
           "ok": true,
@@ -201,6 +195,12 @@
           "ok": true,
           "code": 200,
           "ms": 540
+        },
+        {
+          "t": "2026-12-06 12:30:30",
+          "ok": true,
+          "code": 200,
+          "ms": 867
         }
       ]
     },
@@ -213,16 +213,10 @@
       "remark": "",
       "ok": true,
       "status_code": 200,
-      "latency_ms": 461,
+      "latency_ms": 544,
       "error": null,
-      "checked_at": "2026-12-06 12:25:27",
+      "checked_at": "2026-12-06 12:30:30",
       "history": [
-        {
-          "t": "2026-12-06 09:58:44",
-          "ok": true,
-          "code": 200,
-          "ms": 425
-        },
         {
           "t": "2026-12-06 10:03:46",
           "ok": true,
@@ -396,6 +390,12 @@
           "ok": true,
           "code": 200,
           "ms": 461
+        },
+        {
+          "t": "2026-12-06 12:30:30",
+          "ok": true,
+          "code": 200,
+          "ms": 544
         }
       ]
     },
@@ -408,16 +408,10 @@
       "remark": "",
       "ok": true,
       "status_code": 200,
-      "latency_ms": 927,
+      "latency_ms": 1225,
       "error": null,
-      "checked_at": "2026-12-06 12:25:27",
+      "checked_at": "2026-12-06 12:30:30",
       "history": [
-        {
-          "t": "2026-12-06 09:58:44",
-          "ok": true,
-          "code": 200,
-          "ms": 409
-        },
         {
           "t": "2026-12-06 10:03:46",
           "ok": true,
@@ -591,6 +585,12 @@
           "ok": true,
           "code": 200,
           "ms": 927
+        },
+        {
+          "t": "2026-12-06 12:30:30",
+          "ok": true,
+          "code": 200,
+          "ms": 1225
         }
       ]
     },
@@ -603,16 +603,10 @@
       "remark": "地址来自 model_addr.json 的 url 字段；本机直连 *.trycloudflare.com 会被重置，需走系统代理。",
       "ok": false,
       "status_code": 502,
-      "latency_ms": 1237,
+      "latency_ms": 1235,
       "error": "HTTP 502",
-      "checked_at": "2026-12-06 12:25:29",
+      "checked_at": "2026-12-06 12:30:31",
       "history": [
-        {
-          "t": "2026-12-06 09:58:45",
-          "ok": false,
-          "code": 502,
-          "ms": 1170
-        },
         {
           "t": "2026-12-06 10:03:47",
           "ok": false,
@@ -786,6 +780,12 @@
           "ok": false,
           "code": 502,
           "ms": 1237
+        },
+        {
+          "t": "2026-12-06 12:30:31",
+          "ok": false,
+          "code": 502,
+          "ms": 1235
         }
       ]
     },
@@ -797,17 +797,11 @@
       "addr_source": "C:/Users/Administrator/Desktop/02_开发项目/HermesMobile/logs/current_url.txt",
       "remark": "本机直连 *.trycloudflare.com 会在 TLS 握手阶段被重置（需走系统代理 127.0.0.1:7890）；探测失败不等于服务下线，请以服务端实际运行为准。",
       "ok": false,
-      "status_code": 530,
-      "latency_ms": 1200,
-      "error": "HTTP 530",
-      "checked_at": "2026-12-06 12:25:29",
+      "status_code": null,
+      "latency_ms": null,
+      "error": "连接失败：[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)",
+      "checked_at": "2026-12-06 12:30:31",
       "history": [
-        {
-          "t": "2026-12-06 09:58:45",
-          "ok": false,
-          "code": null,
-          "ms": null
-        },
         {
           "t": "2026-12-06 10:03:47",
           "ok": false,
@@ -981,6 +975,12 @@
           "ok": false,
           "code": 530,
           "ms": 1200
+        },
+        {
+          "t": "2026-12-06 12:30:31",
+          "ok": false,
+          "code": null,
+          "ms": null
         }
       ]
     },
@@ -993,16 +993,10 @@
       "remark": "",
       "ok": true,
       "status_code": 200,
-      "latency_ms": 3,
+      "latency_ms": 2,
       "error": null,
-      "checked_at": "2026-12-06 12:25:29",
+      "checked_at": "2026-12-06 12:30:31",
       "history": [
-        {
-          "t": "2026-12-06 09:58:45",
-          "ok": true,
-          "code": 200,
-          "ms": 3
-        },
         {
           "t": "2026-12-06 10:03:47",
           "ok": true,
@@ -1176,6 +1170,12 @@
           "ok": true,
           "code": 200,
           "ms": 3
+        },
+        {
+          "t": "2026-12-06 12:30:31",
+          "ok": true,
+          "code": 200,
+          "ms": 2
         }
       ]
     },
@@ -1190,14 +1190,8 @@
       "status_code": 200,
       "latency_ms": 3,
       "error": null,
-      "checked_at": "2026-12-06 12:25:29",
+      "checked_at": "2026-12-06 12:30:31",
       "history": [
-        {
-          "t": "2026-12-06 09:58:45",
-          "ok": true,
-          "code": 200,
-          "ms": 3
-        },
         {
           "t": "2026-12-06 10:03:47",
           "ok": true,
@@ -1371,6 +1365,12 @@
           "ok": true,
           "code": 200,
           "ms": 3
+        },
+        {
+          "t": "2026-12-06 12:30:31",
+          "ok": true,
+          "code": 200,
+          "ms": 3
         }
       ]
     },
@@ -1385,14 +1385,8 @@
       "status_code": null,
       "latency_ms": null,
       "error": "连接失败：[WinError 10061] 由于目标计算机积极拒绝，无法连接。",
-      "checked_at": "2026-12-06 12:25:29",
+      "checked_at": "2026-12-06 12:30:31",
       "history": [
-        {
-          "t": "2026-12-06 09:58:45",
-          "ok": false,
-          "code": null,
-          "ms": null
-        },
         {
           "t": "2026-12-06 10:03:47",
           "ok": false,
@@ -1566,6 +1560,12 @@
           "ok": false,
           "code": null,
           "ms": null
+        },
+        {
+          "t": "2026-12-06 12:30:31",
+          "ok": false,
+          "code": null,
+          "ms": null
         }
       ]
     },
@@ -1580,14 +1580,8 @@
       "status_code": 404,
       "latency_ms": 2,
       "error": null,
-      "checked_at": "2026-12-06 12:25:29",
+      "checked_at": "2026-12-06 12:30:31",
       "history": [
-        {
-          "t": "2026-12-06 09:58:45",
-          "ok": true,
-          "code": 404,
-          "ms": 2
-        },
         {
           "t": "2026-12-06 10:03:47",
           "ok": true,
@@ -1761,6 +1755,12 @@
           "ok": true,
           "code": 404,
           "ms": 2
+        },
+        {
+          "t": "2026-12-06 12:30:31",
+          "ok": true,
+          "code": 404,
+          "ms": 2
         }
       ]
     },
@@ -1775,14 +1775,8 @@
       "status_code": 200,
       "latency_ms": 1528,
       "error": null,
-      "checked_at": "2026-12-06 12:25:29",
+      "checked_at": "2026-12-06 12:30:31",
       "history": [
-        {
-          "t": "2026-12-06 09:58:45",
-          "ok": true,
-          "code": 200,
-          "ms": 1545
-        },
         {
           "t": "2026-12-06 10:03:47",
           "ok": true,
@@ -1956,6 +1950,12 @@
           "ok": true,
           "code": 200,
           "ms": 1528
+        },
+        {
+          "t": "2026-12-06 12:30:31",
+          "ok": true,
+          "code": 200,
+          "ms": 1528
         }
       ]
     },
@@ -1970,14 +1970,8 @@
       "status_code": null,
       "latency_ms": null,
       "error": "连接失败：[WinError 10061] 由于目标计算机积极拒绝，无法连接。",
-      "checked_at": "2026-12-06 12:25:29",
+      "checked_at": "2026-12-06 12:30:31",
       "history": [
-        {
-          "t": "2026-12-06 09:58:45",
-          "ok": false,
-          "code": null,
-          "ms": null
-        },
         {
           "t": "2026-12-06 10:03:47",
           "ok": false,
@@ -2151,9 +2145,15 @@
           "ok": false,
           "code": null,
           "ms": null
+        },
+        {
+          "t": "2026-12-06 12:30:31",
+          "ok": false,
+          "code": null,
+          "ms": null
         }
       ]
     }
   ],
-  "embedded_at": "2026-12-06 12:30:03"
+  "embedded_at": "2026-12-06 12:35:05"
 }
